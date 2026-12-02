@@ -25,9 +25,11 @@ Software Integration Level (SIL):
 | **SIL** | **Maturity** | Tracking software progress from SIL-1 (Basic Concept Exploration) to SIL-9 (Foundational Software). |
 
 
+
 ## Software and Libraries
 
-**Auto-Compliance Score**: Percentage of Argo software development guidelines met by a repository (only guidelines that can be checked automatically are accounted for).
+**Auto-Compliance Score**: Percentage of Argo software development guidelines met by a repository (only guidelines that 
+can be checked automatically are accounted for in this view).
 
 [//]: # (Below is an interactive visualization of the health and integration of software/lib within the EuroArgoDev ecosystem.)
 

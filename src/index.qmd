@@ -26,6 +26,37 @@ If you're an Argo expert, you may also want to look at:
 
 These are just examples of the **EuroArgoDev** content, check out all other 💞 projects below ...
 
+### Stack families
+
+The EuroArgoDev platform is home to a diverse set of codebases, from core software libraries to shared expertise and 
+experimental projects. To keep our ecosystem organized, all repositories are uniquely assigned to one of four Stack Families:
+
+**1. Software and libraries**:
+This family contains codebases that adhere to Argo software development guidelines and are intended for use by the community.
+
+*   **Criteria:** Adherence to software guidelines (e.g. versioning, testing, and maintenance intent).
+*   **Examples:** Tools like `pyowc`, `decoders`, `dm_floats`, `VirtualFleet` or `argopy`.
+
+**2. Knowledge and expertise**:
+Repositories dedicated to building or sharing Argo-related intelligence rather than functional code.
+
+*   **Criteria:** Forums, discussion platforms, manuals, cookbooks, or technical references.
+*   **Examples:** `ArgoOnlineSchool`, `publicQCforum` or `sensor_metadata_json`.
+
+**3. Sandbox, snippets, examples, templates**:
+This family captures content that provides value through reuse or education but is not a formal software product.
+
+*   **Criteria:** Tutorials, code samples, analysis scripts, "one-shot" efforts for a project or content supporting another repository.
+*   **Examples:** `ISAdecisionploot` `Argo_life_expectancy_analyses`, `argopy-training` or helper tools like `binder-links-creator`.
+
+**4. Private playground**:
+Repositories for experimental, disposable, and testing content that does not require maintenance nor significant sharing.
+
+*   **Criteria:** "Playgrounds" for new ideas, prototyping, and demonstration repositories.
+*   **Examples:** `hello_uv` or `argo_rust_lab`.
+
+
+
 ### More  
 
 [ 📬 Contact support](mailto:contact@euro-argo.eu?subject=euroargodev) if you're having urgent question, and we’ll help you sort it out !
