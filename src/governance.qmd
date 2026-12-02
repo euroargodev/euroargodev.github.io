@@ -1,0 +1,19 @@
+---
+title: "EuroArgoDev Governance"
+---
+
+To sustain EuroArgoDev's momentum while ensuring long-term security and transparency, we are formalizing a structured 
+governance model. This initiative addresses the need for appropriate management policies as the platform continues to 
+grow and the technological context to evolve.
+
+Decisions from the Euro-Argo ERIC Management Board #18 (26-27th Nov. 2026) established a specialized **EuroArgoDev Steering Group**,
+designated by the ERIC Management Board, comprising approximately 5 members with deep platform expertise and external 
+stakeholder representation. This group is responsible for:
+
+- Providing strategic guidance on the platform visibility and sustainability.
+- Mitigating risks associated with platform continuity and service availability.
+- Overseeing high-level policy implementation (e.g., codes of conduct, AI usage guidelines).
+- Reporting directly to the Management Board.
+
+During this interim transition period—allowing time for the group's formal constitution and nomination, Guillaume Maze 
+and Kevin Balem will serve as *interim platform leads* before the Steering Group officially commences its mission.

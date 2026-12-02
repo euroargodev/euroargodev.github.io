@@ -27,6 +27,7 @@ Here is the list of SIL titles:
 ### SIL certification
 
 SILs are envisioned as a two-way improvement feature:
+
 - It helps RI staff develop software by providing clear benchmarks and goals.
 - It provides software with a RI certification, recognizing its compliance with Argo RI expectations at a given level.
 

@@ -19,8 +19,8 @@ website:
         text: Software Integration Level
       - href: policy.qmd
         text: Policies
-      - href: dashboard.qmd
-        text: Dashboard
+      - href: governance.qmd
+        text: Governance
       - href: about.qmd
         text: About
   bread-crumbs: true
