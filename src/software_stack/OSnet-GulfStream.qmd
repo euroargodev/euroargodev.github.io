@@ -1,0 +1,19 @@
+
+---
+title: OSnet-GulfStream
+date: 2023-03-13 17:02
+author: ['[gmaze](https://github.com/gmaze)', '[EPauthenet](https://github.com/EPauthenet)']
+href: https://github.com/euroargodev/OSnet-GulfStream
+categories: ['neural-network']
+description: 'Language: Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## A model to predict T/S profiles in the Gulf Stream region from surface data  
+[https://github.com/euroargodev/OSnet-GulfStream ↗](https://github.com/euroargodev/OSnet-GulfStream)  
+
+

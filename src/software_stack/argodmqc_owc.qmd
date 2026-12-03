@@ -1,0 +1,19 @@
+
+---
+title: argodmqc_owc
+date: 2026-08-06 09:10
+author: ['[edsmall-bodc](https://github.com/edsmall-bodc)', '[gmaze](https://github.com/gmaze)', '[kamwal](https://github.com/kamwal)', '[jamclar](https://github.com/jamclar)', '[halebodc](https://github.com/halebodc)', '[matcor451](https://github.com/matcor451)', '[thogar-computer](https://github.com/thogar-computer)', '[MCazaly](https://github.com/MCazaly)']
+href: https://github.com/euroargodev/argodmqc_owc
+categories: ['dmqc', 'quality-control']
+description: 'Language: Python, {{< badge argo-core "core" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Argo float salinity calibration software  
+[https://github.com/euroargodev/argodmqc_owc ↗](https://github.com/euroargodev/argodmqc_owc)  
+
+

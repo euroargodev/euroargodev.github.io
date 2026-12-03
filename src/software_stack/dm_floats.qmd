@@ -1,0 +1,19 @@
+
+---
+title: dm_floats
+date: 2026-09-10 08:05
+author: ['[cabanesc](https://github.com/cabanesc)']
+href: https://github.com/euroargodev/dm_floats
+categories: ['dmqc', 'quality-control']
+description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Matlab tools for creating  OWC input files and writing  D_files from OWC results  
+[https://github.com/euroargodev/dm_floats ↗](https://github.com/euroargodev/dm_floats)  
+
+

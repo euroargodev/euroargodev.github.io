@@ -1,0 +1,18 @@
+
+---
+title: matIRR2PAR
+date: 2026-04-08 16:03
+author: ['[sebartoloni](https://github.com/sebartoloni)', '[EdLeymarie](https://github.com/EdLeymarie)']
+href: https://github.com/euroargodev/matIRR2PAR
+description: 'Language: MATLAB, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Calculation of PAR from multispectral irradiance profiles according to Argo recommendations (MATLAB version)  
+[https://github.com/euroargodev/matIRR2PAR ↗](https://github.com/euroargodev/matIRR2PAR)  
+
+

@@ -1,0 +1,19 @@
+
+---
+title: LOCODOX
+date: 2026-10-02 08:15
+author: ['[treynaud](https://github.com/treynaud)', '[gmaze](https://github.com/gmaze)']
+href: https://github.com/euroargodev/LOCODOX
+categories: ['calibration', 'oxygen', 'quality-control', 'dmqc']
+description: 'Language: MATLAB, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Sofware for adjusting Argo oxygen profils  
+[https://github.com/euroargodev/LOCODOX ↗](https://github.com/euroargodev/LOCODOX)  
+
+

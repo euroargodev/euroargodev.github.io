@@ -1,0 +1,19 @@
+
+---
+title: DMQC_status_and_statistics
+date: 2026-10-19 11:43
+author: ['[delphinedobler](https://github.com/delphinedobler)', '[lucarduini](https://github.com/lucarduini)']
+href: https://github.com/euroargodev/DMQC_status_and_statistics
+categories: ['dmqc', 'quality-control']
+description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Figures for DMQC statistics for a given list of floats  
+[https://github.com/euroargodev/DMQC_status_and_statistics ↗](https://github.com/euroargodev/DMQC_status_and_statistics)  
+
+

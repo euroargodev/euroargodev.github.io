@@ -1,0 +1,19 @@
+
+---
+title: pydox
+date: 2026-11-09 15:21
+author: ['[gmaze](https://github.com/gmaze)', '[CKermabon](https://github.com/CKermabon)']
+href: https://github.com/euroargodev/pydox
+categories: ['calibration', 'oxygen', 'quality-control', 'dmqc']
+description: 'Language: Python, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## A Python library for Argo Oxygen Calibration and Adjustment  
+[https://github.com/euroargodev/pydox ↗](https://github.com/euroargodev/pydox)  
+
+

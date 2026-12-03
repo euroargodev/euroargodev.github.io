@@ -1,0 +1,19 @@
+
+---
+title: VirtualFleet_webapp
+date: 2026-10-14 12:20
+author: ['[fricour](https://github.com/fricour)']
+href: https://github.com/euroargodev/VirtualFleet_webapp
+categories: ['traj', 'osse']
+description: 'Language: Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Web app for the VirtualFleet package. A user-friendly way to launch and analyse simulations of virtual Argo float trajectories.  
+[https://github.com/euroargodev/VirtualFleet_webapp ↗](https://github.com/euroargodev/VirtualFleet_webapp)  
+
+

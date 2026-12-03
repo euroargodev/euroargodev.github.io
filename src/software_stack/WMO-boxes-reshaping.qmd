@@ -1,0 +1,19 @@
+
+---
+title: WMO-boxes-reshaping
+date: 2021-09-24 09:41
+author: ['[gnotarstefano](https://github.com/gnotarstefano)']
+href: https://github.com/euroargodev/WMO-boxes-reshaping
+categories: ['dmqc', 'reference-database', 'quality-control']
+description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## WMO boxes used in OWC are reshaped according to the dimensions of selected sub-basins.  
+[https://github.com/euroargodev/WMO-boxes-reshaping ↗](https://github.com/euroargodev/WMO-boxes-reshaping)  
+
+

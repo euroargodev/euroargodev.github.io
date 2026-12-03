@@ -1,0 +1,19 @@
+
+---
+title: argo-metadata-validator
+date: 2026-07-14 14:58
+author: ['[matcor451](https://github.com/matcor451)', '[gmaze](https://github.com/gmaze)', '[hb-bodc](https://github.com/hb-bodc)']
+href: https://github.com/euroargodev/argo-metadata-validator
+categories: ['dac', 'meta']
+description: 'Language: Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Validator for ARGO sensor, platform, and float metadata JSON files  
+[https://github.com/euroargodev/argo-metadata-validator ↗](https://github.com/euroargodev/argo-metadata-validator)  
+
+

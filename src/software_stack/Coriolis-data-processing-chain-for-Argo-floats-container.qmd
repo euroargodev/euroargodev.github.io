@@ -1,0 +1,19 @@
+
+---
+title: Coriolis-data-processing-chain-for-Argo-floats-container
+date: 2026-01-29 11:46
+author: ['[leobr29](https://github.com/leobr29)', '[tcarval](https://github.com/tcarval)']
+href: https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats-container
+categories: ['dac']
+description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Coriolis data processing chain for Argo floats Containerized  
+[https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats-container ↗](https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats-container)  
+
+

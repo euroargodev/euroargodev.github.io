@@ -6,16 +6,30 @@ format:
    code-fold: true
    code-tools: true 
 jupyter: python3
+listing:
+  id: software-listings
+  contents: software_stack
+#  contents:
+#    - software_stack/items.yml
+#  template: software_stack/stack.ejs.md  
+  sort: "date desc"
+  type: grid
+  page-size: 1000
+  grid-columns: 4
+  sort-ui: [title, date, mission]
+  fields: [date, title, description, categories, image]
+  image-placeholder: 'assets/images/euroargodev-icon.png'
+  image-height: '70px'
+  categories: cloud
 ---
 
-## Architecture & Ecosystem
 
-The Argo Software Stack is a comprehensive framework for developing, evaluating, and maturing open-source software 
-within the European Argo community (EuroArgo), and beyond. It provides not only the tools to access and work with Argo 
-data but also the standardized pathways to ensure that all community-contributed software adheres to quality, 
+The **Argo Software Stack** is a comprehensive framework for developing, evaluating, and maturing open-source software 
+within the European Argo community (EuroArgo), and beyond. It provides not only tools to access and work with Argo 
+data but also a standardized pathways to ensure that all community-contributed software adheres to quality, 
 interoperability, and FAIR principles.
 
-The Stack is built upon three core pillars: The EuroArgeDev Platform, Software Development Guidelines, and the 
+The stack is built upon three core pillars: The EuroArgeDev Platform, Software Development Guidelines, and the 
 Software Integration Level (SIL):
 
 | Pillar | Function | Key Feature                                                                                         |
@@ -25,108 +39,35 @@ Software Integration Level (SIL):
 | **SIL** | **Maturity** | Tracking software progress from SIL-1 (Basic Concept Exploration) to SIL-9 (Foundational Software). |
 
 
+## List of Software and Libraries
 
-## Software and Libraries
+Since the EuroArgoDev platform is home to a diverse set of content, from core software libraries to documentation, shared expertise and 
+experimental projects, the **Argo Software Stack** focuses only on repositories with **Software and libraries**. This 
+family of repositories contains codebases that adhere to Argo software development guidelines and are intended for use by the community. 
 
-**Auto-Compliance Score**: Percentage of Argo software development guidelines met by a repository (only guidelines that 
-can be checked automatically are accounted for in this view).
+[A real-time view of the list is available here](https://github.com/orgs/euroargodev/repositories?q=props.StackFamily%3A%22Software+and+libraries%22) and 
+below is a documented and curated list of all **Software and Libraries** of the **Argo Software Stack**:
+
+[//]: # ({{< embed /assets/md/20261125-euroargodev-software-repo-description.qmd >}})
+
+::: {#software-listings}
+:::
+
+## Stack health: compliance to standards
+
+The overarching goal of the **Argo Software Stack** is to provide the European Argo community with robust open-source tools, 
+which follows FAIR and FAIR4RS standards.  
+
+Some of the Argo software development guidelines can be checked automatically. So, below is the list of all **Software and 
+Libraries** of the **Argo Software Stack** color-coded with a *compliance score* (i.e. the percentage of guidelines that 
+can be checked automatically that are met by a project).
+
+In the future, we'll work with these project developers to foster self-evaluation to increase guidelines coverage, with 
+dedicated tools like the [Software-Evaluator](https://euroargodev.github.io/Software-Evaluator).  
 
 [//]: # (Below is an interactive visualization of the health and integration of software/lib within the EuroArgoDev ecosystem.)
 
 ```{python}
 #| echo: false
-#| output: false
-import json
-import plotly.graph_objects as go
-
-# 1. LOAD THE DATA 
-# Source: https://euroargodev.github.io/Software-Evaluator/dashboard/
-# Source: https://github.com/orgs/euroargodev/projects/24/views/9?sliceBy%5Bvalue%5D=Software+and+libraries
-try:
-    with open('assets/json/20261125-dashboard_data.json', 'r') as f:
-        json_data = json.load(f)
-    with open('assets/json/20261201-euroargodev-software-repo-census.json', 'r') as f:
-        soft_repo_data = json.load(f)        
-except FileNotFoundError:
-    # Fallback mock data if you run this outside the folder
-    print("Note: Dashboard file not found, using mock data for preview.")
-    pass
-
-# 2. PROCESS THE DATA (Calculating SIL/Health)
-repos_data = []
-for entry in json_data:
-    repo_name = entry["repository"]["repo"]
-    if len([r for r in soft_repo_data if r['content']['title'] == repo_name]) == 1:
-
-        sil = entry["repository"].get("sil_level", 1)
-        
-        # Calculate Health Score (Percentage of met guidelines, those auto evaluated)
-        total_weight = entry['stats']['autoCriteria']
-        met_weight = entry['stats']['metCriteria']
-        
-        health_score = (met_weight / total_weight * 100) if total_weight > 0 else 0
-        
-        repos_data.append({
-            "name": repo_name,
-            "sil": sil,
-            "health": health_score,
-            "status": "Critical" if health_score < 50 else ("Warning" if health_score < 80 else "Healthy")
-        })
-
-# Sort by SIL level (bottom to top in chart: 1 -> 9)
-# repos_data.sort(key=lambda x: x["sil"])
-    
-# Sort by SIL level (Descending: Highest SIL at top of pyramid)
-repos_data.sort(key=lambda x: x["sil"], reverse=True)
-```
-
-```{python}
-#| echo: false
-
-# 3. CREATE THE VISUALIZATION LIGHT MODE
-fig = go.Figure()
-
-colors_map = {
-    "Critical": "#ef5350", # Red
-    "Warning":  "#feca57", # Orange
-    "Healthy":  "#43a047"  # Green
-}
-
-# Prepare trace data
-x_scores = [d['health'] for d in repos_data]
-# y_labels = [f"SIL {d['sil']} - {d['name']}" for d in repos_data]
-# y_labels = [f"{d['name']} [SIL {d['sil']}]" for d in repos_data]
-y_labels = [f"{d['name']}" for d in repos_data]
-colors = [colors_map[d['status']] for d in repos_data]
-
-# Add the main bar trace
-fig = fig.add_trace(go.Bar(
-    x=x_scores,
-    y=y_labels, 
-    orientation='h',
-    name='Health Score',
-    marker=dict(
-        color=colors,
-        line=dict(color='white', width=2)  # White gaps between stack blocks
-    ),
-    text=[f"{score:.0f}%" for score in x_scores],
-    textposition='auto', # Now valid because we are using a Bar chart!
-    hoverinfo='y+x',
-))
-
-# Update layout to look like a "Stack" or Pyramid base
-fig_light = fig.update_layout(
-    # title_text="<b>ARGO SOFTWARE AND LIBRARIES HEALTH (Pyramid View)</b>",
-    # yaxis_title="Repository & Integration Level",
-    xaxis_title="Auto-Compliance Score (%)",
-    font=dict(family="Courier New, monospace", size=12),
-    height=800,
-    showlegend=False, # Hide legend as labels are on the chart
-    template='plotly_white',
-    yaxis=dict(autorange="reversed"), # Ensure SIL 9 is at the top
-    xaxis=dict(range=[0, max(105, max(x_scores) + 5)]) # Dynamic range based on data
-)
-
-# Render the figure for Quarto
-fig_light.show()
+{{< include /assets/python/software_stack_viz_compliance2.py >}}
 ```

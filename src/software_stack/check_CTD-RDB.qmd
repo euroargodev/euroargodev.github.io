@@ -1,0 +1,19 @@
+
+---
+title: check_CTD-RDB
+date: 2023-02-08 16:46
+author: ['[imab4bsh](https://github.com/imab4bsh)']
+href: https://github.com/euroargodev/check_CTD-RDB
+categories: ['dmqc', 'quality-control', 'reference-database', 'quality-control']
+description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Checking the status of the CTD Reference database (RDB)  
+[https://github.com/euroargodev/check_CTD-RDB ↗](https://github.com/euroargodev/check_CTD-RDB)  
+
+

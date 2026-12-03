@@ -1,0 +1,18 @@
+
+---
+title: CANYON-MED
+date: 2024-06-10 15:46
+author: ['[MarineFou](https://github.com/MarineFou)']
+href: https://github.com/euroargodev/CANYON-MED
+description: 'Language: R, MATLAB, Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## CANYON-MED codes and training weights  
+[https://github.com/euroargodev/CANYON-MED ↗](https://github.com/euroargodev/CANYON-MED)  
+
+

@@ -1,0 +1,19 @@
+
+---
+title: BBP_RTQC
+date: 2023-05-14 11:12
+author: ['[grgdll](https://github.com/grgdll)']
+href: https://github.com/euroargodev/BBP_RTQC
+categories: ['bbp', 'rtqc', 'quality-control']
+description: 'Language: Python, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## Proposed tests for RTQC of BBP700 data  
+[https://github.com/euroargodev/BBP_RTQC ↗](https://github.com/euroargodev/BBP_RTQC)  
+
+

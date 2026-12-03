@@ -1,0 +1,18 @@
+
+---
+title: bgc_derivation
+date: 2022-10-25 14:38
+author: ['[MCazaly](https://github.com/MCazaly)', '[vidkris](https://github.com/vidkris)', '[qtl-bodc](https://github.com/qtl-bodc)', '[SteveLoch](https://github.com/SteveLoch)', '[matdon17](https://github.com/matdon17)']
+href: https://github.com/euroargodev/bgc_derivation
+description: 'Language: MATLAB, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## The project for developing a common set of BGC parameter derivation equation functions.  
+[https://github.com/euroargodev/bgc_derivation ↗](https://github.com/euroargodev/bgc_derivation)  
+
+

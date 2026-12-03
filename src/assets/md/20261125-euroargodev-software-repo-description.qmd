@@ -1,0 +1,266 @@
+
+→ [https://github.com/euroargodev/dm_floats](https://github.com/euroargodev/dm_floats)  
+**Matlab tools for creating  OWC input files and writing  D_files from OWC results**  
+Language: MATLAB  
+Topics: [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2026-09-10 08:05  
+Contributor(s): [cabanesc](https://github.com/cabanesc)  
+
+→ [https://github.com/euroargodev/ArgoData.jl](https://github.com/euroargodev/ArgoData.jl)  
+**Argo data processing and analysis**  
+Language: Julia  
+Topics:   
+Last commit: 2026-10-12 03:45  
+Contributor(s): [gaelforget](https://github.com/gaelforget), [JuliaTagBot](https://github.com/JuliaTagBot), [enrico-mi](https://github.com/enrico-mi)  
+
+→ [https://github.com/euroargodev/VirtualFleet](https://github.com/euroargodev/VirtualFleet)  
+**Make and analyse simulations of virtual Argo float trajectories**  
+Language: Python  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [simulation](https://github.com/topics/simulation), [software](https://github.com/topics/software)  
+Last commit: 2026-11-09 14:57  
+Contributor(s): [gmaze](https://github.com/gmaze), [quai20](https://github.com/quai20), [fricour](https://github.com/fricour)  
+
+→ [https://github.com/euroargodev/argopy](https://github.com/euroargodev/argopy)  
+**A python library for Argo data beginners and experts**  
+Language: Python  
+Topics: [argo](https://github.com/topics/argo), [argo-data](https://github.com/topics/argo-data), [argo-floats](https://github.com/topics/argo-floats), [oceanography](https://github.com/topics/oceanography), [python](https://github.com/topics/python)  
+Last commit: 2026-11-23 19:40  
+Contributor(s): [gmaze](https://github.com/gmaze), [quai20](https://github.com/quai20), [fricour](https://github.com/fricour), [Jade2097](https://github.com/Jade2097), [charles-turner-1](https://github.com/charles-turner-1), [ocefpaf](https://github.com/ocefpaf), [DocOtak](https://github.com/DocOtak), [ArneTR](https://github.com/ArneTR), [dhruvbalwada](https://github.com/dhruvbalwada), [dicentiu](https://github.com/dicentiu), [tylertucker202](https://github.com/tylertucker202), [alex-kolmakov](https://github.com/alex-kolmakov), [schwehr](https://github.com/schwehr), [rabernat](https://github.com/rabernat)  
+
+→ [https://github.com/euroargodev/matlab_profiles_visualization](https://github.com/euroargodev/matlab_profiles_visualization)  
+**A Matlab GUI to work with Argo data**  
+Language: MATLAB  
+Topics: [argo-data](https://github.com/topics/argo-data), [argo-floats](https://github.com/topics/argo-floats), [data-visualization](https://github.com/topics/data-visualization), [matlab](https://github.com/topics/matlab)  
+Last commit: 2020-04-07 17:27  
+Contributor(s): [gnotarstefano](https://github.com/gnotarstefano), [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/check_CTD-RDB](https://github.com/euroargodev/check_CTD-RDB)  
+**Checking the status of the CTD Reference database (RDB)**  
+Language: MATLAB  
+Topics: [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [matlab](https://github.com/topics/matlab), [qc](https://github.com/topics/qc), [quality-control](https://github.com/topics/quality-control), [reference-database](https://github.com/topics/reference-database)  
+Last commit: 2023-02-08 16:46  
+Contributor(s): [imab4bsh](https://github.com/imab4bsh)  
+
+→ [https://github.com/euroargodev/argodmqc_owc](https://github.com/euroargodev/argodmqc_owc)  
+**Argo float salinity calibration software**  
+Language: HTML  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [oceanography](https://github.com/topics/oceanography), [python](https://github.com/topics/python), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2026-08-06 09:10  
+Contributor(s): [edsmall-bodc](https://github.com/edsmall-bodc), [gmaze](https://github.com/gmaze), [kamwal](https://github.com/kamwal), [jamclar](https://github.com/jamclar), [halebodc](https://github.com/halebodc), [matcor451](https://github.com/matcor451), [thogar-computer](https://github.com/thogar-computer), [MCazaly](https://github.com/MCazaly)  
+
+→ [https://github.com/euroargodev/BBP_RTQC](https://github.com/euroargodev/BBP_RTQC)  
+**Proposed tests for RTQC of BBP700 data**  
+Language: Jupyter Notebook  
+Topics: [argo](https://github.com/topics/argo), [argo-bgc](https://github.com/topics/argo-bgc), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [bbp](https://github.com/topics/bbp), [python](https://github.com/topics/python), [quality-control](https://github.com/topics/quality-control), [rtqc](https://github.com/topics/rtqc)  
+Last commit: 2023-05-14 11:12  
+Contributor(s): [grgdll](https://github.com/grgdll)  
+
+→ [https://github.com/euroargodev/DMQC_status_and_statistics](https://github.com/euroargodev/DMQC_status_and_statistics)  
+**Figures for DMQC statistics for a given list of floats**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2026-10-19 11:43  
+Contributor(s): [delphinedobler](https://github.com/delphinedobler), [lucarduini](https://github.com/lucarduini)  
+
+→ [https://github.com/euroargodev/bgc_derivation](https://github.com/euroargodev/bgc_derivation)  
+**The project for developing a common set of BGC parameter derivation equation functions.**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-bgc](https://github.com/topics/argo-bgc), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat)  
+Last commit: 2022-10-25 14:38  
+Contributor(s): [MCazaly](https://github.com/MCazaly), [vidkris](https://github.com/vidkris), [qtl-bodc](https://github.com/qtl-bodc), [SteveLoch](https://github.com/SteveLoch), [matdon17](https://github.com/matdon17)  
+
+→ [https://github.com/euroargodev/seaice_profile](https://github.com/euroargodev/seaice_profile)  
+**Script to calculate calculate the distance to the ice (edge) from a given position (& date)**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argo-traj](https://github.com/topics/argo-traj), [argo-under-ice](https://github.com/topics/argo-under-ice)  
+Last commit: 2023-09-29 16:03  
+Contributor(s): [imab4bsh](https://github.com/imab4bsh)  
+
+→ [https://github.com/euroargodev/argortqcpy](https://github.com/euroargodev/argortqcpy)  
+**Development of a complete, infrastructure agnostic, Argo near real-time quality control test toolbox in Python**  
+Language: Python  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [quality-control](https://github.com/topics/quality-control), [rtqc](https://github.com/topics/rtqc)  
+Last commit: 2021-06-22 15:55  
+Contributor(s): [halebodc](https://github.com/halebodc), [MCazaly](https://github.com/MCazaly), [matdon17](https://github.com/matdon17)  
+
+→ [https://github.com/euroargodev/Check_new_D-files](https://github.com/euroargodev/Check_new_D-files)  
+**Check consistency of new D files**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control), [rtqc](https://github.com/topics/rtqc)  
+Last commit: 2021-06-24 10:04  
+Contributor(s): [mpacciaroniOGS](https://github.com/mpacciaroniOGS)  
+
+→ [https://github.com/euroargodev/plot_timeseries_NS](https://github.com/euroargodev/plot_timeseries_NS)  
+**DMQC plot timeseries of interpolated salinity in Nordic Seas in OWC**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2021-10-18 11:38  
+Contributor(s): [imab4bsh](https://github.com/imab4bsh)  
+
+→ [https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP](https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP)  
+**R tool for accessing, processing, and visualizing BGC Argo**  
+Language: R  
+Topics: [argo](https://github.com/topics/argo), [argo-bgc](https://github.com/topics/argo-bgc), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat)  
+Last commit: 2023-03-08 12:56  
+Contributor(s): [qjutard](https://github.com/qjutard), [catsch](https://github.com/catsch)  
+
+→ [https://github.com/euroargodev/terrain-following](https://github.com/euroargodev/terrain-following)  
+**This is the terrain-following interpolation algorithm  documented in Yamazaki+(2020) https://doi.org/10.1029/2019JC015406.**  
+Language: Python  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argo-traj](https://github.com/topics/argo-traj), [argo-under-ice](https://github.com/topics/argo-under-ice), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2022-12-08 08:23  
+Contributor(s): [KaiheYamazaki](https://github.com/KaiheYamazaki)  
+
+→ [https://github.com/euroargodev/WMO-boxes-reshaping](https://github.com/euroargodev/WMO-boxes-reshaping)  
+**WMO boxes used in OWC are reshaped according to the dimensions of selected sub-basins.**  
+Language: MATLAB  
+Topics: [argo](https://github.com/topics/argo), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control), [reference-database](https://github.com/topics/reference-database)  
+Last commit: 2021-09-24 09:41  
+Contributor(s): [gnotarstefano](https://github.com/gnotarstefano)  
+
+→ [https://github.com/euroargodev/OSnet-GulfStream](https://github.com/euroargodev/OSnet-GulfStream)  
+**A model to predict T/S profiles in the Gulf Stream region from surface data**  
+Language: PureBasic  
+Topics: [neural-network](https://github.com/topics/neural-network), [oceanography](https://github.com/topics/oceanography)  
+Last commit: 2023-03-13 17:02  
+Contributor(s): [gmaze](https://github.com/gmaze), [EPauthenet](https://github.com/EPauthenet)  
+
+→ [https://github.com/euroargodev/dm_floats_deep](https://github.com/euroargodev/dm_floats_deep)  
+**Matlab tools for creating OWC input files (with Cpcor corrected) and writing D_files from OWC results : for DEEP floats**  
+Language: MATLAB  
+Topics: [argo-deep](https://github.com/topics/argo-deep), [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2026-09-10 10:50  
+Contributor(s): [cabanesc](https://github.com/cabanesc)  
+
+→ [https://github.com/euroargodev/VirtualFleet_recovery](https://github.com/euroargodev/VirtualFleet_recovery)  
+**Argo float recovery helper**  
+Language: Python  
+Topics: [argo-floats](https://github.com/topics/argo-floats), [recovery](https://github.com/topics/recovery), [simulation](https://github.com/topics/simulation), [virtualfleet](https://github.com/topics/virtualfleet)  
+Last commit: 2024-04-12 09:03  
+Contributor(s): [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats](https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats)  
+**Coriolis data processing chain for Argo floats**  
+Language: MATLAB  
+Topics: [argo-dac](https://github.com/topics/argo-dac), [argo-floats](https://github.com/topics/argo-floats)  
+Last commit: 2026-02-04 18:26  
+Contributor(s): [couppeym](https://github.com/couppeym), [tcarval](https://github.com/tcarval), [leobr29](https://github.com/leobr29)  
+
+→ [https://github.com/euroargodev/Coriolis-under-ice-positioning](https://github.com/euroargodev/Coriolis-under-ice-positioning)  
+**Coriolis under-ice positioning algorithm**  
+Language: MATLAB  
+Topics: [argo-dac](https://github.com/topics/argo-dac), [argo-floats](https://github.com/topics/argo-floats)  
+Last commit: 2022-12-07 19:03  
+Contributor(s): [catsch](https://github.com/catsch), [tcarval](https://github.com/tcarval)  
+
+→ [https://github.com/euroargodev/CANYON-MED](https://github.com/euroargodev/CANYON-MED)  
+**CANYON-MED codes and training weights**  
+Language: R  
+Topics:   
+Last commit: 2024-06-10 15:46  
+Contributor(s): [MarineFou](https://github.com/MarineFou)  
+
+→ [https://github.com/euroargodev/LOCODOX](https://github.com/euroargodev/LOCODOX)  
+**Sofware for adjusting Argo oxygen profils**  
+Language: MATLAB  
+Topics: [argo-bgc](https://github.com/topics/argo-bgc), [argo-floats](https://github.com/topics/argo-floats), [dmqc](https://github.com/topics/dmqc), [oxygen](https://github.com/topics/oxygen)  
+Last commit: 2026-10-02 08:15  
+Contributor(s): [treynaud](https://github.com/treynaud), [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/DMQC-fun](https://github.com/euroargodev/DMQC-fun)  
+**DMQC-fun is a comprehensive toolbox for performing DMQC on and salinity calibration of core data from Argo floats.**  
+Language: MATLAB  
+Topics:   
+Last commit: 2023-10-26 15:34  
+Contributor(s): [evenrev1](https://github.com/evenrev1), [imab4bsh](https://github.com/imab4bsh)  
+
+→ [https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats-container](https://github.com/euroargodev/Coriolis-data-processing-chain-for-Argo-floats-container)  
+**Coriolis data processing chain for Argo floats Containerized**  
+Language: MATLAB  
+Topics:   
+Last commit: 2026-01-29 11:46  
+Contributor(s): [leobr29](https://github.com/leobr29), [tcarval](https://github.com/tcarval)  
+
+→ [https://github.com/euroargodev/PAR_BGC_Argo](https://github.com/euroargodev/PAR_BGC_Argo)  
+**Calculation of unbiased PAR from multispectral irradiance profiles**  
+Language:   
+Topics:   
+Last commit: 2025-04-25 18:04  
+Contributor(s): [jaipipor](https://github.com/jaipipor)  
+
+→ [https://github.com/euroargodev/argo-metadata-validator](https://github.com/euroargodev/argo-metadata-validator)  
+**Validator for ARGO sensor, platform, and float metadata JSON files**  
+Language: Python  
+Topics:   
+Last commit: 2026-07-14 14:58  
+Contributor(s): [matcor451](https://github.com/matcor451), [gmaze](https://github.com/gmaze), [hb-bodc](https://github.com/hb-bodc)  
+
+→ [https://github.com/euroargodev/EasyOneArgo](https://github.com/euroargodev/EasyOneArgo)  
+**To deliver the best Argo data to users in the simplest way, No QC flags; No data mode; No manuals - Just straight forward good data**  
+Language: MATLAB  
+Topics: [argofloats](https://github.com/topics/argofloats)  
+Last commit: 2026-10-16 09:39  
+Contributor(s): [tcarval](https://github.com/tcarval)  
+
+→ [https://github.com/euroargodev/argo-metadata-loader](https://github.com/euroargodev/argo-metadata-loader)  
+****  
+Language: Python  
+Topics:   
+Last commit: 2026-01-20 08:42  
+Contributor(s): [matcor451](https://github.com/matcor451)  
+
+→ [https://github.com/euroargodev/pydox](https://github.com/euroargodev/pydox)  
+**A Python library for Argo Oxygen Calibration and Adjustment**  
+Language: Python  
+Topics: [argo-bgc](https://github.com/topics/argo-bgc), [argo-floats](https://github.com/topics/argo-floats), [calibration](https://github.com/topics/calibration), [oxygen](https://github.com/topics/oxygen), [quality-control](https://github.com/topics/quality-control)  
+Last commit: 2026-11-09 15:21  
+Contributor(s): [gmaze](https://github.com/gmaze), [CKermabon](https://github.com/CKermabon)  
+
+→ [https://github.com/euroargodev/pysprof](https://github.com/euroargodev/pysprof)  
+**A Python library to generate Sprof files**  
+Language:   
+Topics:   
+Last commit: 2026-11-24 10:17  
+Contributor(s): [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/matsprof](https://github.com/euroargodev/matsprof)  
+**Standalone Matlab script to generate Sprof files**  
+Language: MATLAB  
+Topics:   
+Last commit: 2026-11-25 09:04  
+Contributor(s): [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/pyIRR2PAR](https://github.com/euroargodev/pyIRR2PAR)  
+**Calculation of PAR from multispectral irradiance profiles according to Argo recommendations (Python version)**  
+Language: Python  
+Topics:   
+Last commit: 2026-04-08 12:32  
+Contributor(s): [EdLeymarie](https://github.com/EdLeymarie), [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/matIRR2PAR](https://github.com/euroargodev/matIRR2PAR)  
+**Calculation of PAR from multispectral irradiance profiles according to Argo recommendations (MATLAB version)**  
+Language: MATLAB  
+Topics:   
+Last commit: 2026-04-08 16:03  
+Contributor(s): [sebartoloni](https://github.com/sebartoloni), [EdLeymarie](https://github.com/EdLeymarie)  
+
+→ [https://github.com/euroargodev/FloatMatcher](https://github.com/euroargodev/FloatMatcher)  
+**A python library for third-party dataset matchup with Argo floats **  
+Language: Jupyter Notebook  
+Topics:   
+Last commit: 2026-11-25 15:04  
+Contributor(s): [cwebear](https://github.com/cwebear), [gmaze](https://github.com/gmaze)  
+
+→ [https://github.com/euroargodev/VirtualFleet_webapp](https://github.com/euroargodev/VirtualFleet_webapp)  
+**Web app for the VirtualFleet package. A user-friendly way to launch and analyse simulations of virtual Argo float trajectories.**  
+Language: Python  
+Topics:   
+Last commit: 2026-10-14 12:20  
+Contributor(s): [fricour](https://github.com/fricour)  
+
+→ [https://github.com/euroargodev/argoflat](https://github.com/euroargodev/argoflat)  
+**The Argo dataset as a lossless (not opinionated), analysis-ready, cloud-optimized contiguous ragged array**  
+Language: Python  
+Topics: [analysis-ready](https://github.com/topics/analysis-ready), [arco](https://github.com/topics/arco), [argo-floats](https://github.com/topics/argo-floats), [argofloat](https://github.com/topics/argofloat), [cloud-optimized](https://github.com/topics/cloud-optimized), [ragged-array](https://github.com/topics/ragged-array)  
+Last commit: 2026-11-16 13:32  
+Contributor(s): [gmaze](https://github.com/gmaze)  

@@ -1,0 +1,18 @@
+
+---
+title: BGC-ARGO_R_WORKSHOP
+date: 2023-03-08 12:56
+author: ['[qjutard](https://github.com/qjutard)', '[catsch](https://github.com/catsch)']
+href: https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP
+description: 'Language: R, {{< badge argo-bgc "bgc" >}}'
+title-block-banner: true
+language:
+    title-block-published: 'Last update'
+    title-block-author-single: 'Contributor'
+    title-block-author-plural: 'Contributors'
+    title-block-keywords: 'Topics'
+---  
+## R tool for accessing, processing, and visualizing BGC Argo  
+[https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP ↗](https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP)  
+
+

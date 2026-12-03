@@ -51,7 +51,7 @@ format:
     theme:
       light: sandstone
       dark: darkly
-    fontsize: 1.0em
+    fontsize: 1.1em
     respect-user-color-scheme: true
     css: assets/css/styles.css
     toc: true
@@ -67,3 +67,30 @@ resources:
 
 execute:
   freeze: auto
+
+extensions:
+  badge: # https://m.canouil.dev/quarto-badge/reference.html
+    # Example: Version {{< badge stable "2.5.0" >}}, beside a feature still marked {{< badge experimental alpha >}}.
+    badges:
+#      - key: stable
+#        colour: green
+#      - key: experimental
+#        class: bg-info
+#      - key: release
+#        colour: dodgerblue
+#        icon: tag
+#        href: https://github.com/mcanouil/quarto-badge/releases/tag/{{value}}
+#        target: _blank
+#        title: "Open release {{value}} in a new tab"
+      - key: argo-core
+        colour: dodgerblue
+        icon: bookmark-star
+      - key: argo-bgc
+        colour: green
+        icon: bookmark-star
+      - key: argo-deep
+        colour: blue
+        icon: bookmark-star
+      - key: argo-polar
+        colour: gray
+        icon: bookmark-star
