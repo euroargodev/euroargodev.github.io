@@ -6,6 +6,7 @@ author: ['[edsmall-bodc](https://github.com/edsmall-bodc)', '[gmaze](https://git
 href: https://github.com/euroargodev/argodmqc_owc
 categories: ['dmqc', 'quality-control']
 description: 'Language: Python, {{< badge argo-core "core" >}}'
+image: '/assets/images/software_logo/argodmqc_owc.png'
 title-block-banner: true
 language:
     title-block-published: 'Last update'

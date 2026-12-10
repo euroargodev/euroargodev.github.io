@@ -1,5 +1,5 @@
 ---
-title: "Argo Research Infrastructure: Software Integration Level (SIL)"
+title: "Argo R.I. Software Integration Level (SIL)"
 draft: true
 ---
 A framework to assess the development stage and/or integration level of Argo-related software, from early concepts to foundational tools.
@@ -19,10 +19,7 @@ Here is the list of SIL titles:
 - 🧪 SIL-3: Minimal Viable Research Software 
 - 🔄 SIL-4: Structured Open-Source Project 
 - ✅ SIL-5: Verified Research Software 
-- 👥 SIL-6: Community-Driven Tool 
-- 🏗️ SIL-7: Robust Open-Source Software
-- 🌍 SIL-8: Mature Open-Source Software
-- 🏛️ SIL-9: Foundational Software
+
 
 ### SIL certification
 
@@ -46,7 +43,7 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
 
 ## SIL Description
 
-### 🏆 **SIL-1: Basic Concept Exploration**
+#### 🏆 SIL-1: Basic Concept Exploration
 
 - **Focus**: Early exploratory stage.
 - **Description**: Initial research ideas or concepts often explored as a simple script or notebook.
@@ -57,7 +54,12 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
     - The Project uses English as a primary language (eg: in documentation, codebase) ([#41↗](https://github.com/euroargodev/software_guidelines/issues/41))
     - The software is released under an open-source license ([#56↗](https://github.com/euroargodev/software_guidelines/issues/56))
 
-### 🛠️ **SIL-2: Functional Prototype**
+![SIL-1](https://img.shields.io/badge/content-🏆%201--Basic%20Concept%20Exploration-066889?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```markdown
+![SIL-1](https://img.shields.io/badge/content-🏆%201--Basic%20Concept%20Exploration-066889?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```
+
+#### 🛠️ SIL-2: Functional Prototype
 
 - **Focus**: Moving toward broader applicability.
 - **Description**: Standalone code that expand the initial concept into a functional tool with a clear purpose.
@@ -70,7 +72,12 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
     - The project is hosted on a web-based development platform (e.g., GitHub or GitLab). ([#39↗](https://github.com/euroargodev/software_guidelines/issues/39))
     - The software uses an open-source programming language ([#59↗](https://github.com/euroargodev/software_guidelines/issues/59))
 
-### 🧪 **SIL-3: Minimal Viable Research Software**
+![SIL-2](https://img.shields.io/badge/content-🛠️%202--Functional%20Prototype-00788f?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```markdown
+![SIL-2](https://img.shields.io/badge/content-🛠️%202--Functional%20Prototype-00788f?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level
+```
+
+#### 🧪 SIL-3: Minimal Viable Research Software
 
 - **Focus**: Limited sharing and reproducibility.
 - **Description**: The software is usable by collaborators in a limited context, with basic documentation and installation instructions.
@@ -86,7 +93,12 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
     - The software documentation includes usage guidelines and examples ([#47↗](https://github.com/euroargodev/software_guidelines/issues/47))
     - The software provides a clear description of its dependencies ([#57↗](https://github.com/euroargodev/software_guidelines/issues/57))
 
-### 🔄 **SIL-4: Structured Open-Source Project**
+![SIL-3](https://img.shields.io/badge/content-🧪%203--Minimal%20Viable%20Research%20Software-00888d?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```markdown
+![SIL-3](https://img.shields.io/badge/content-🧪%203--Minimal%20Viable%20Research%20Software-00888d?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```
+
+#### 🔄 SIL-4: Structured Open-Source Project
 
 - **Focus**: Adoption of open-source principles.
 - **Description**: Transition to a structured open-source project with initial community input and adherence to Argo standards and open-source best practices.
@@ -109,7 +121,13 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
     - The software documentation is hosted on the web ([#48↗](https://github.com/euroargodev/software_guidelines/issues/48))
     - The software is distributed via well-known services (e.g., pip or conda for Python) ([#53↗](https://github.com/euroargodev/software_guidelines/issues/53))
 
-### ✅ **SIL-5: Verified Research Software**
+
+![SIL-4](https://img.shields.io/badge/content-🔄%204--Structured%20Open%20Source%20Project-009784?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```markdown
+![SIL-4](https://img.shields.io/badge/content-🔄%204--Structured%20Open%20Source%20Project-009784?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
+```
+
+#### ✅ SIL-5: Verified Research Software
 
 - **Focus**: Broader use and validation within the community.
 - **Description**: The software is stable, well-documented, and ready for broader use in the Argo community.
@@ -130,108 +148,7 @@ Each SIL is assigned a list of [Argo software development guidelines](https://gi
     - The software is registered in at least one public software registry (e.g., Zenodo, Seanoe, Research Software Directory) ([#55↗](https://github.com/euroargodev/software_guidelines/issues/55))
     - Unit tests cover multiple operating systems ([#62↗](https://github.com/euroargodev/software_guidelines/issues/62))
 
-### 👥 **SIL-6: Community-Driven Tool**
-
-- **Focus**: Initial community engagement.
-- **Description**: The software is actively used by the Argo community, with contributions from external developers.
-- **Guidelines** (6): 
-  - **Argo specific**:
-    - The project has multiple collaborators from the Argo community ([#31↗](https://github.com/euroargodev/software_guidelines/issues/31))
-  - **General**:
-    - Code review meetings are organized when needed ([#7↗](https://github.com/euroargodev/software_guidelines/issues/7))
-    - Each pull request is reviewed by at least one collaborator ([#11↗](https://github.com/euroargodev/software_guidelines/issues/11))
-    - Issues or bugs are fully documented ([#15↗](https://github.com/euroargodev/software_guidelines/issues/15))
-    - The project defines expected standards of conduct when engaging in the project (e.g. includes a CODE_OF_CONDUCT file to the codebase) ([#29↗](https://github.com/euroargodev/software_guidelines/issues/29))
-    - The project includes a document describing how to contribute ([#38↗](https://github.com/euroargodev/software_guidelines/issues/38))
-
-### 🏗️ **SIL-7: Robust Open-Source Software**
-
-- **Focus**: Stability and robustness.
-- **Description**: Robust open-source software with a solid architecture and established role in the community.
-- **Guidelines** (5): 
-  - **Argo specific**:
-    - The project has multiple collaborators from outside the Argo community ([#30↗](https://github.com/euroargodev/software_guidelines/issues/30))
-    - The software is registered in an Argo software registry (AST or Argo-BGC dedicated webpages) ([#54↗](https://github.com/euroargodev/software_guidelines/issues/54))
-  - **General**:
-    - Software training sessions are periodically organized ([#20↗](https://github.com/euroargodev/software_guidelines/issues/20))
-    - There is a published paper associated with the software (e.g. JOSS article) ([#61↗](https://github.com/euroargodev/software_guidelines/issues/61))
-    - The project uses public communication channels to publish news and updates ([#67↗](https://github.com/euroargodev/software_guidelines/issues/67))
-
-### 🌍 **SIL-8: Mature Open-Source Software**
-
-- **Focus**: Operational and mature.
-- **Description**: Software proven to perform reliably in extensive use cases or collaborative research initiatives.
-- **Guidelines** (2): 
-  - **Argo specific**:
-    - User meetings or workshops are held and communicated within the Argo community ([#63↗](https://github.com/euroargodev/software_guidelines/issues/63))
-  - **General**:
-    - Project meetings are periodically organized ([#19↗](https://github.com/euroargodev/software_guidelines/issues/19))
-
-### 🏛️ **SIL-9: Foundational Software**
-
-- **Focus**: Widespread adoption and sustainability.
-- **Description**: The software is a critical component of the Argo research infrastructure.
-- **Guidelines** (2): 
-  - **Argo specific**:
-    - The project has a long-term sustainability plan ([#68↗](https://github.com/euroargodev/software_guidelines/issues/68))
-  - **General**:
-    - The software ensures timely distribution of updates ([#51↗](https://github.com/euroargodev/software_guidelines/issues/51))
-
-
-## SIL census
-
-The number of guidelines attributed to a SIL is nearly gaussian, which creates a standard _learning curve_ with the steepest evolution starting at SIL-3 to reach SIL-4 and 5.
-
-![Ng_per_sil.png](assets/images/Ng_per_sil.png)
-
-![Ng_per_sil_adoption.png](assets/images/Ng_per_sil_adoption.png)
-
-![sil_adoption_curve.png](assets/images/sil_adoption_curve.png)
-
-## Badges
-
-![SIL-1](https://img.shields.io/badge/content-🏆%201--Basic%20Concept%20Exploration-066889?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-1](https://img.shields.io/badge/content-🏆%201--Basic%20Concept%20Exploration-066889?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
-![SIL-2](https://img.shields.io/badge/content-🛠️%202--Functional%20Prototype-00788f?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-2](https://img.shields.io/badge/content-🛠️%202--Functional%20Prototype-00788f?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level
-```
-
-![SIL-3](https://img.shields.io/badge/content-🧪%203--Minimal%20Viable%20Research%20Software-00888d?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-3](https://img.shields.io/badge/content-🧪%203--Minimal%20Viable%20Research%20Software-00888d?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
-![SIL-4](https://img.shields.io/badge/content-🔄%204--Structured%20Open%20Source%20Project-009784?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-4](https://img.shields.io/badge/content-🔄%204--Structured%20Open%20Source%20Project-009784?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
 ![SIL-5](https://img.shields.io/badge/content-✅%205--Verified%20Research%20Software-17a575?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
 ```markdown
 ![SIL-5](https://img.shields.io/badge/content-✅%205--Verified%20Research%20Software-17a575?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
 ```
-
-![SIL-6](https://img.shields.io/badge/content-👥%206--Community%20Driven%20Tool-53b063?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-6](https://img.shields.io/badge/content-👥%206--Community%20Driven%20Tool-53b063?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
-![SIL-7](https://img.shields.io/badge/content-🏗️%207--Robust%20Open%20Source%20Software-82b951?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-7](https://img.shields.io/badge/content-🏗️%207--Robust%20Open%20Source%20Software-82b951?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
-![SIL-8](https://img.shields.io/badge/content-🌍%208--Mature%20Open%20Source%20Software-b2bf44?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-8](https://img.shields.io/badge/content-🌍%208--Field%20Tested%20Open%20Source%20Software-b2bf44?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-
-![SIL-9](https://img.shields.io/badge/content-🏛️%209--Fundational%20Software-e4c144?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```markdown
-![SIL-9](https://img.shields.io/badge/content-🏛️%209--Fundational%20Software-e4c144?logo=opensourceinitiative&logoColor=green&label=Argo%20R.I.%20Software%20Integration%20Level)
-```
-

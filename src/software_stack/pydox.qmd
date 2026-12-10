@@ -6,6 +6,7 @@ author: ['[gmaze](https://github.com/gmaze)', '[CKermabon](https://github.com/CK
 href: https://github.com/euroargodev/pydox
 categories: ['calibration', 'oxygen', 'quality-control', 'dmqc']
 description: 'Language: Python, {{< badge argo-bgc "bgc" >}}'
+image: '/assets/images/software_logo/pydox.png'
 title-block-banner: true
 language:
     title-block-published: 'Last update'

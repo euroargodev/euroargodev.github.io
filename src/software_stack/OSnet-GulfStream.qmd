@@ -6,6 +6,7 @@ author: ['[gmaze](https://github.com/gmaze)', '[EPauthenet](https://github.com/E
 href: https://github.com/euroargodev/OSnet-GulfStream
 categories: ['neural-network', 'machine-learning']
 description: 'Language: Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+image: '/assets/images/software_logo/OSnet-GulfStream.png'
 title-block-banner: true
 language:
     title-block-published: 'Last update'

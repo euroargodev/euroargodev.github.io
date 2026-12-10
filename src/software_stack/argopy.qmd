@@ -6,6 +6,7 @@ author: ['[gmaze](https://github.com/gmaze)', '[quai20](https://github.com/quai2
 href: https://github.com/euroargodev/argopy
 categories: ['data-visualization']
 description: 'Language: Python, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+image: '/assets/images/software_logo/argopy.png'
 title-block-banner: true
 language:
     title-block-published: 'Last update'
