@@ -5,7 +5,7 @@ date: 2026-09-10 08:05
 author: ['[cabanesc](https://github.com/cabanesc)']
 href: https://github.com/euroargodev/dm_floats
 categories: ['dmqc', 'quality-control']
-description: 'Language: MATLAB, {{< badge argo-core "core" >}} {{< badge argo-deep "deep" >}} {{< badge argo-bgc "bgc" >}} {{< badge argo-polar "polar" >}}'
+description: 'Language: MATLAB, {{< badge argo-deep "deep" >}} {{< badge argo-core "core" >}}'
 title-block-banner: true
 language:
     title-block-published: 'Last update'

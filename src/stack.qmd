@@ -32,11 +32,25 @@ interoperability, and FAIR principles.
 The stack is built upon three core pillars: The EuroArgeDev Platform, Software Development Guidelines, and the 
 Software Integration Level (SIL):
 
-| Pillar | Function | Key Feature                                                                                         |
-| :--- | :--- |:----------------------------------------------------------------------------------------------------|
-| **EuroArgeDev** | **Platform** | Hosting tool with services like git, wiki, forum, etc.                                              |
-| **Guidelines** | **Standards** | Enforcing FAIR principles and Argo-specific data compliance.                                        |
-| **SIL** | **Maturity** | Tracking software progress from SIL-1 (Basic Concept Exploration) to SIL-9 (Foundational Software). |
+| Pillar | Function | Key Feature                                                                              |
+| :--- | :--- |:-----------------------------------------------------------------------------------------|
+| **EuroArgeDev** | **Platform** | Hosting tool with services like git, wiki, forum, etc.                                   |
+| **Guidelines** | **Standards** | Enforcing FAIR principles and Argo-specific data compliance.                             |
+| **SIL** | **Maturity** | Tracking software progress from Basic Concept Exploration to Verified Research Software. |
+
+
+[//]: # (Below is an interactive visualization of the stack)
+
+## Synthetic and interactive view of the stack
+
+Below are represented the 38 software currently in the stack (as of 2026/12/10). Each software is positioned along the Argo mission they 
+contribute (x-axis) and the level of input data they consume (y-axis). Each software is further colored with its Software 
+Guideline compliance level (for 0% light to 100% dark green).
+
+```{python}
+#| echo: false
+{{< include /assets/python/software_stack_viz_recap.py >}}
+```
 
 
 ## List of Software and Libraries
