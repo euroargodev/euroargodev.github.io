@@ -27,7 +27,7 @@ listing:
 The **Argo Software Stack** is a comprehensive framework for developing, evaluating, and maturing open-source software 
 within the European Argo community (EuroArgo), and beyond. It provides not only tools to access and work with Argo 
 data but also a standardized pathways to ensure that all community-contributed software adheres to quality, 
-interoperability, and FAIR principles.
+interoperability, and FAIR(4RS) principles.
 
 The stack is built upon three core pillars: The EuroArgeDev Platform, Software Development Guidelines, and the 
 Software Integration Level (SIL):
@@ -38,6 +38,7 @@ Software Integration Level (SIL):
 | **Guidelines** | **Standards** | Enforcing FAIR(4RS) principles and Argo-specific compliance.                             |
 | **SIL** | **Maturity** | Tracking software progress from Basic Concept Exploration to Verified Research Software. |
 
+<br>
 
 ## Synthetic and interactive view of the stack
 
