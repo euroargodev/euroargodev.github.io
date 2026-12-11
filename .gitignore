@@ -6,3 +6,4 @@ _site/
 .jekyll-metadata
 img/pictograms.zip
 /.ipynb_checkpoints
+/src/_freeze
