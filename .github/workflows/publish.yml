@@ -30,6 +30,8 @@ jobs:
         uses: quarto-dev/quarto-actions/render@v2
         with:
           path: src
+        env:
+          QUARTO_PYTHON: ${{ github.workspace }}/.venv/bin/python
 
       - name: Upload static files as artifact
         id: deployment
