@@ -7,3 +7,4 @@ _site/
 img/pictograms.zip
 /.ipynb_checkpoints
 /src/_freeze
+src/_freeze/stack/execute-results/html.json
