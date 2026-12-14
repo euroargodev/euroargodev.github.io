@@ -5,6 +5,5 @@ _site/
 .jekyll-cache/
 .jekyll-metadata
 img/pictograms.zip
-/.ipynb_checkpoints
-/src/_freeze
-src/_freeze/stack/execute-results/html.json
+.ipynb_checkpoints
+src/_freeze
