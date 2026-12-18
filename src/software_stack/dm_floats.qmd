@@ -15,5 +15,5 @@ language:
 ---  
 ## Matlab tools for creating  OWC input files and writing  D_files from OWC results  
 [https://github.com/euroargodev/dm_floats ↗](https://github.com/euroargodev/dm_floats)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

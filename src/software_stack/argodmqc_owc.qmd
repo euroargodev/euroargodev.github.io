@@ -16,5 +16,5 @@ language:
 ---  
 ## Argo float salinity calibration software  
 [https://github.com/euroargodev/argodmqc_owc ↗](https://github.com/euroargodev/argodmqc_owc)  
-
-
+Compliance score with guidelines: {{< badge score-good "good (81.25 %)" >}}  
+  

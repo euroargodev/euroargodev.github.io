@@ -15,5 +15,5 @@ language:
 ---  
 ## Proposed tests for RTQC of BBP700 data  
 [https://github.com/euroargodev/BBP_RTQC ↗](https://github.com/euroargodev/BBP_RTQC)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (75.0 %)" >}}  
+  

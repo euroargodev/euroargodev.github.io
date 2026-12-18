@@ -15,5 +15,5 @@ language:
 ---  
 ## Script to calculate calculate the distance to the ice (edge) from a given position (& date)  
 [https://github.com/euroargodev/seaice_profile ↗](https://github.com/euroargodev/seaice_profile)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

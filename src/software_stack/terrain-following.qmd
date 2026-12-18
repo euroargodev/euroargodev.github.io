@@ -15,5 +15,5 @@ language:
 ---  
 ## This is the terrain-following interpolation algorithm  documented in Yamazaki+(2020) https://doi.org/10.1029/2019JC015406.  
 [https://github.com/euroargodev/terrain-following ↗](https://github.com/euroargodev/terrain-following)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

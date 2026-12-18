@@ -15,5 +15,5 @@ language:
 ---  
 ##   
 [https://github.com/euroargodev/argo-metadata-loader ↗](https://github.com/euroargodev/argo-metadata-loader)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (62.5 %)" >}}  
+  

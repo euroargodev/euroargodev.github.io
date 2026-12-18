@@ -15,5 +15,5 @@ language:
 ---  
 ## Figures for DMQC statistics for a given list of floats  
 [https://github.com/euroargodev/DMQC_status_and_statistics ↗](https://github.com/euroargodev/DMQC_status_and_statistics)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (56.25 %)" >}}  
+  

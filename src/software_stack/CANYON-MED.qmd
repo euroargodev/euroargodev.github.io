@@ -15,5 +15,5 @@ language:
 ---  
 ## CANYON-MED codes and training weights  
 [https://github.com/euroargodev/CANYON-MED ↗](https://github.com/euroargodev/CANYON-MED)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (56.25 %)" >}}  
+  

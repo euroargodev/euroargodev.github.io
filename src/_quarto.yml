@@ -3,8 +3,10 @@ project:
   output-dir: _site
 
 website:
-  favicon: assets/images/Argo_logo_tallspacer.png
   title: "EuroArgoDev"
+  favicon: assets/images/Argo_logo_tallspacer.png
+  image: assets/images/Argo_logo_tallspacer.png
+  image-alt: "EuroArgoDev"
   navbar:
     pinned: true
     collapse-below: lg
@@ -23,6 +25,22 @@ website:
         text: Governance
       - href: about.qmd
         text: About
+#  sidebar:
+#    style: "docked"
+#    search: true
+#    contents:
+#      - text: "Home"
+#        href: index.qmd
+#      - section: "Argo Software Stack"
+#        href: stack.qmd
+#        contents:
+#          - guidelines.qmd
+#          - sil.qmd
+#      - section: "Community"
+#        contents:
+#          - governance.qmd
+#          - policy.qmd
+#          - about.qmd
   bread-crumbs: true
   page-navigation: true
   page-footer:
@@ -35,6 +53,9 @@ website:
   repo-url: https://github.com/euroargodev/euroargodev.github.io
   repo-actions: [edit, source, issue]
   repo-subdir: src
+  open-graph:
+    locale: en_USA
+    site-name: EuroArgoDev
   plausible-analytics:
     path: _plausible.html
   cookie-consent: false
@@ -72,9 +93,9 @@ extensions:
   badge: # https://m.canouil.dev/quarto-badge/reference.html
     # Example: Version {{< badge stable "2.5.0" >}}, beside a feature still marked {{< badge experimental alpha >}}.
     badges:
-#      - key: stable
-#        colour: green
-#      - key: experimental
+      - key: stable
+        colour: green
+      - key: experimental
 #        class: bg-info
 #      - key: release
 #        colour: dodgerblue
@@ -94,3 +115,25 @@ extensions:
       - key: argo-polar
         colour: gray
         icon: bookmark-star
+
+      - key: score-perfect
+        colour: "#577590"
+        icon: list-check
+      - key: score-excellent
+        colour: "#43aa8b"
+        icon: list-check
+      - key: score-good
+        colour: "#90be6d"
+        icon: list-check
+      - key: score-moderate
+        colour: "#f9c74f"
+        icon: list-check
+      - key: score-fair
+        colour: "#f8961e"
+        icon: list-check
+      - key: score-poor
+        colour: "#f3722c"
+        icon: list-check
+      - key: score-critical
+        colour: "#f94144"
+        icon: list-check

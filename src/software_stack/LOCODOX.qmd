@@ -15,5 +15,5 @@ language:
 ---  
 ## Sofware for adjusting Argo oxygen profils  
 [https://github.com/euroargodev/LOCODOX ↗](https://github.com/euroargodev/LOCODOX)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (68.75 %)" >}}  
+  

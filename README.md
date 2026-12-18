@@ -25,3 +25,5 @@ Start local live server:
 ```bash
 uv run quarto preview src
 ```
+
+Analytics: https://plausible.io/euroargodev.github.io

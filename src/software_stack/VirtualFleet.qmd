@@ -16,5 +16,5 @@ language:
 ---  
 ## Make and analyse simulations of virtual Argo float trajectories  
 [https://github.com/euroargodev/VirtualFleet ↗](https://github.com/euroargodev/VirtualFleet)  
-
-
+Compliance score with guidelines: {{< badge score-good "good (87.5 %)" >}}  
+  

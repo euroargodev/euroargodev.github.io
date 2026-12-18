@@ -15,5 +15,5 @@ language:
 ---  
 ## Check consistency of new D files  
 [https://github.com/euroargodev/Check_new_D-files ↗](https://github.com/euroargodev/Check_new_D-files)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

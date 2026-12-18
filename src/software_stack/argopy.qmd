@@ -16,5 +16,5 @@ language:
 ---  
 ## A python library for Argo data beginners and experts  
 [https://github.com/euroargodev/argopy ↗](https://github.com/euroargodev/argopy)  
-
-
+Compliance score with guidelines: {{< badge score-perfect "perfect (100.0 %)" >}}  
+  

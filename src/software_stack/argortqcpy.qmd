@@ -15,5 +15,5 @@ language:
 ---  
 ## Development of a complete, infrastructure agnostic, Argo near real-time quality control test toolbox in Python  
 [https://github.com/euroargodev/argortqcpy ↗](https://github.com/euroargodev/argortqcpy)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (75.0 %)" >}}  
+  

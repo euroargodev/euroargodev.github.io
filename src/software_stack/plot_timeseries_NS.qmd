@@ -15,5 +15,5 @@ language:
 ---  
 ## DMQC plot timeseries of interpolated salinity in Nordic Seas in OWC  
 [https://github.com/euroargodev/plot_timeseries_NS ↗](https://github.com/euroargodev/plot_timeseries_NS)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

@@ -14,5 +14,5 @@ language:
 ---  
 ## The project for developing a common set of BGC parameter derivation equation functions.  
 [https://github.com/euroargodev/bgc_derivation ↗](https://github.com/euroargodev/bgc_derivation)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (56.25 %)" >}}  
+  

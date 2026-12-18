@@ -15,5 +15,5 @@ language:
 ---  
 ## Checking the status of the CTD Reference database (RDB)  
 [https://github.com/euroargodev/check_CTD-RDB ↗](https://github.com/euroargodev/check_CTD-RDB)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

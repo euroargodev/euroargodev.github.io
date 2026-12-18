@@ -14,5 +14,5 @@ language:
 ---  
 ## R tool for accessing, processing, and visualizing BGC Argo  
 [https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP ↗](https://github.com/euroargodev/BGC-ARGO_R_WORKSHOP)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (62.5 %)" >}}  
+  

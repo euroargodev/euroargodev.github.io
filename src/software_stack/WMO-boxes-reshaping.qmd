@@ -15,5 +15,5 @@ language:
 ---  
 ## WMO boxes used in OWC are reshaped according to the dimensions of selected sub-basins.  
 [https://github.com/euroargodev/WMO-boxes-reshaping ↗](https://github.com/euroargodev/WMO-boxes-reshaping)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

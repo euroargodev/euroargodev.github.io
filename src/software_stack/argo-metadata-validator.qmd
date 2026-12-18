@@ -15,5 +15,5 @@ language:
 ---  
 ## Validator for ARGO sensor, platform, and float metadata JSON files  
 [https://github.com/euroargodev/argo-metadata-validator ↗](https://github.com/euroargodev/argo-metadata-validator)  
-
-
+Compliance score with guidelines: {{< badge score-good "good (81.25 %)" >}}  
+  

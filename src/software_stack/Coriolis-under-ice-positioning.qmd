@@ -15,5 +15,5 @@ language:
 ---  
 ## Coriolis under-ice positioning algorithm  
 [https://github.com/euroargodev/Coriolis-under-ice-positioning ↗](https://github.com/euroargodev/Coriolis-under-ice-positioning)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (62.5 %)" >}}  
+  

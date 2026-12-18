@@ -16,5 +16,5 @@ language:
 ---  
 ## A model to predict T/S profiles in the Gulf Stream region from surface data  
 [https://github.com/euroargodev/OSnet-GulfStream ↗](https://github.com/euroargodev/OSnet-GulfStream)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (75.0 %)" >}}  
+  

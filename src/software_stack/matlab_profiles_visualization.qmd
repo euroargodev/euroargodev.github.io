@@ -15,5 +15,5 @@ language:
 ---  
 ## A Matlab GUI to work with Argo data  
 [https://github.com/euroargodev/matlab_profiles_visualization ↗](https://github.com/euroargodev/matlab_profiles_visualization)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (56.25 %)" >}}  
+  

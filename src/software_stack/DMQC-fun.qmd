@@ -14,5 +14,5 @@ language:
 ---  
 ## DMQC-fun is a comprehensive toolbox for performing DMQC on and salinity calibration of core data from Argo floats.  
 [https://github.com/euroargodev/DMQC-fun ↗](https://github.com/euroargodev/DMQC-fun)  
-
-
+Compliance score with guidelines: {{< badge score-fair "fair (50.0 %)" >}}  
+  

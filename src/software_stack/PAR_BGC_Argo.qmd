@@ -14,5 +14,5 @@ language:
 ---  
 ## Calculation of unbiased PAR from multispectral irradiance profiles  
 [https://github.com/euroargodev/PAR_BGC_Argo ↗](https://github.com/euroargodev/PAR_BGC_Argo)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (68.75 %)" >}}  
+  

@@ -14,5 +14,5 @@ language:
 ---  
 ## Argo data processing and analysis  
 [https://github.com/euroargodev/ArgoData.jl ↗](https://github.com/euroargodev/ArgoData.jl)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (75.0 %)" >}}  
+  

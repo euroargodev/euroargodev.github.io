@@ -14,5 +14,5 @@ language:
 ---  
 ## Standalone Matlab script to generate Sprof files  
 [https://github.com/euroargodev/matsprof ↗](https://github.com/euroargodev/matsprof)  
-
-
+Compliance score with guidelines: {{< badge score-moderate "moderate (62.5 %)" >}}  
+  
